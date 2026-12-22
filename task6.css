@@ -1,0 +1,42 @@
+body {
+    background-color: lightgray;
+    text-align: center;
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 50px;
+}
+
+.card {
+    width: 300px;
+    background-color: white;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.top {
+    background-color: blue;
+    padding: 30px;
+}
+
+.top img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    border: 5px solid white;
+}
+
+.card p {
+    padding: 10px;
+}
+
+.view {
+    background-color: blue;
+    color: white;
+    padding: 10px;
+    margin: 20px 50px;
+    border-radius: 10px;
+}
