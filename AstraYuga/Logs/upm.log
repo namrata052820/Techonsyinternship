@@ -1,0 +1,16 @@
+[2026-12-23T07:38:18.657Z][INFO] Command-line: 'C:\\Program Files\\Unity\\Hub\\Editor\\6000.6.0b9\\Editor\\Data\\Resources\\PackageManager\\Server\\UnityPackageManager.exe' server -s 14476 --ipc-path Unity-Upm-14476 -l 2 --log-file C:\\Users\\HP\\OneDrive\\文档\\internship\\AstraYuga/Logs/upm.log
+[2026-12-23T07:38:18.752Z][INFO] IPC server started (IPC path=Unity-Upm-14476).
+[2026-12-23T07:38:18.752Z][INFO] Hint: To connect to this UPM instance, launch Unity with the command-line parameter -upmIpcPath Upm-14476.
+[2026-12-23T07:38:22.664Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-23T07:38:22.853Z][INFO] config:project:get-registries <-- Request received
+params: {}
+[2026-12-23T07:38:23.238Z][INFO] config:project:get-registries --> 200 (385 ms)
+[2026-12-23T07:38:23.416Z][INFO] project:list-packages --> 200 (752 ms)
+[2026-12-23T07:38:23.729Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-23T07:38:23.852Z][INFO] project:resolve-packages <-- Request received
+params: {}
+[2026-12-23T07:38:24.004Z][INFO] project:list-packages --> 200 (275 ms)
+[2026-12-23T07:38:24.340Z][INFO] Downloading package [com.unity.package-manager.metadata-6000.6@0.0.115] from registry 'https://packages.unity.com'
+[2026-12-23T07:38:24.940Z][INFO] Finished downloading package [com.unity.package-manager.metadata-6000.6@0.0.115] from registry 'https://packages.unity.com' (size: 11.4 kB, time: 599ms)

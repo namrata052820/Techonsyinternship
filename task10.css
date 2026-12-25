@@ -1,0 +1,52 @@
+
+body {
+    background-color: black;
+    color: white;
+    font-family: Arial;
+}
+
+.main {
+    background-image: url("n.jpg");
+    background-size: cover;
+    height: 600px;
+    text-align: center;
+}
+
+h2 {
+    color: red;
+    font-size: 40px;
+    text-align: left;
+    padding: 20px;
+}
+
+h1 {
+    font-size: 45px;
+    padding-top: 100px;
+}
+
+h3 {
+    font-size: 22px;
+}
+
+p {
+    font-size: 18px;
+}
+
+button {
+    background-color: red;
+    color: white;
+    padding: 10px;
+    border: none;
+}
+
+input {
+    padding: 12px;
+    width: 250px;
+}
+
+select {
+    padding: 10px;
+    background-color: black;
+    color: white;
+    margin-left: 1000px;
+}
