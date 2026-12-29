@@ -1,0 +1,92 @@
+body {
+    margin: 0;
+    padding: 20px;
+    font-family: Arial;
+   background: linear-gradient(125deg, lightblue, pink);
+}
+
+h1 {
+    text-align: center;
+    color: rgb(76, 21, 206);
+    margin-bottom: 40px;
+}
+
+.container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    padding: 20px;
+}
+
+.card {
+    background-color: #abab10;
+    padding: 30px;
+    text-align: center;
+    color: white;
+    border-radius: 10px;
+    box-shadow: 3px 5px 10px gray;
+}
+
+.card h1 {
+    color: rgb(126, 206, 126);
+}
+
+.shadow:hover {
+    box-shadow: 5px 8px 15px black;
+}
+
+.move:hover {
+    transform: translateY(-10px);
+}
+
+.rotate:hover {
+    transform: rotate(5deg);
+}
+
+.shrink:hover {
+    transform: scale(0.9);
+}
+
+.grow:hover {
+    transform: scale(1.1);
+}
+.pulse {
+    background-color: rgb(191, 87, 87);
+    padding: 30px;
+    text-align: center;
+    border-radius: 10px;
+    box-shadow: 3px 5px 10px rgb(185, 147, 147);
+}
+
+    .card {
+    background-color: rgb(50, 148, 154);
+    padding: 30px;
+    text-align: center;
+    border-radius: 10px;
+    box-shadow: 3px 5px 10px rgb(197, 74, 74);
+}
+
+.pulse:hover {
+    animation: heartbeat 1s infinite;
+}
+@keyframes heartbeat {
+    0% {
+        transform: scale(1);
+    }
+
+    25% {
+        transform: scale(1.1);
+    }
+
+    40% {
+        transform: scale(1);
+    }
+
+    60% {
+        transform: scale(1.1);
+    }
+
+    100% {
+        transform: scale(1);
+    }
+}

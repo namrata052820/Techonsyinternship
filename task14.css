@@ -1,0 +1,34 @@
+body {
+    background-color:pink;
+    font-family: Arial;
+}
+
+nav {
+    background-color: orangered;
+    height: 80px;
+    border-radius: 50px;
+    border: 2px solid orangered;
+    box-shadow: 2px 5px 10px orangered;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+}
+
+a {
+    text-decoration: none;
+    color: black;
+    font-size: 20px;
+    margin: 20px;
+}
+
+button {
+    background-color: black;
+    color: white;
+    border: none;
+    border-radius: 30px;
+    padding: 15px 30px;
+    font-size: 18px;
+    cursor: pointer;
+}

@@ -1,0 +1,181 @@
+
+body {
+    margin: 0;
+    background-image: url("universe.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    font-family: Arial;
+    color: white;
+}
+
+h1 {
+    text-align: center;
+}
+
+.solar {
+    width: 900px;
+    height: 700px;
+    position: relative;
+    margin: auto;
+}
+
+.sun {
+    width: 70px;
+    height: 70px;
+    background: orange;
+    border-radius: 50%;
+    position: absolute;
+    top: 315px;
+    left: 415px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+
+.orbit {
+    border: 1px solid white;
+    border-radius: 50%;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+
+.mercury-orbit {
+    width: 120px;
+    height: 120px;
+    animation: rotate 4s linear infinite;
+}
+
+.venus-orbit {
+    width: 190px;
+    height: 190px;
+    animation: rotate 7s linear infinite;
+}
+
+.earth-orbit {
+    width: 270px;
+    height: 270px;
+    animation: rotate 10s linear infinite;
+}
+
+.mars-orbit {
+    width: 350px;
+    height: 350px;
+    animation: rotate 15s linear infinite;
+}
+
+.jupiter-orbit {
+    width: 440px;
+    height: 440px;
+    animation: rotate 20s linear infinite;
+}
+
+.saturn-orbit {
+    width: 530px;
+    height: 530px;
+    animation: rotate 25s linear infinite;
+}
+
+.uranus-orbit {
+    width: 620px;
+    height: 620px;
+    animation: rotate 30s linear infinite;
+}
+
+.neptune-orbit {
+    width: 700px;
+    height: 700px;
+    animation: rotate 35s linear infinite;
+}
+
+
+.planet {
+    position: absolute;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    font-size: 9px;
+}
+
+
+.mercury {
+    width: 25px;
+    height: 25px;
+    background: gray;
+    top: -12px;
+    left: 47px;
+}
+
+.venus {
+    width: 30px;
+    height: 30px;
+    background: orange;
+    top: -15px;
+    left: 80px;
+}
+
+.earth {
+    width: 35px;
+    height: 35px;
+    background: blue;
+    top: -17px;
+    left: 117px;
+}
+
+.mars {
+    width: 30px;
+    height: 30px;
+    background: red;
+    top: -15px;
+    left: 160px;
+}
+
+.jupiter {
+    width: 50px;
+    height: 50px;
+    background: brown;
+    top: -25px;
+    left: 195px;
+}
+
+.saturn {
+    width: 45px;
+    height: 45px;
+    background: goldenrod;
+    top: -22px;
+    left: 242px;
+}
+
+.uranus {
+    width: 35px;
+    height: 35px;
+    background: skyblue;
+    top: -17px;
+    left: 292px;
+}
+
+.neptune {
+    width: 35px;
+    height: 35px;
+    background: darkblue;
+    top: -17px;
+    left: 332px;
+}
+
+
+
+@keyframes rotate {
+    from {
+        transform: translate(-50%, -50%) rotate(0deg);
+    }
+
+    to {
+        transform: translate(-50%, -50%) rotate(360deg);
+    }
+}
